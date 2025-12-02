@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Satyanarayana Alla — Aspiring Full-Stack Developer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animations (optional) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Satyanarayana</a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-resume" href="assets/resume.pdf" download>Download Resume</a>
+      <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero" aria-labelledby="hero-heading">
+    <div class="container hero-grid">
+      <div class="hero-text" data-aos="fade-right">
+        <h1 id="hero-heading">Satyanarayana Alla</h1>
+        <p class="subtitle">Aspiring Python Full-Stack Developer · DSA (Java) · Future Data Scientist</p>
+        <p class="lead">B.Tech (AIML) student at Sri Vasavi Engineering College — CGPA 8.4</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn outline" href="assets/resume.pdf" download>Download Resume</a>
+        </div>
+
+        <div class="links-row" aria-hidden="false">
+          <a class="profile-link" href="https://www.geeksforgeeks.org/user/satyanarayana2712/" target="_blank" rel="noopener">GFG</a>
+          <a class="profile-link" href="https://leetcode.com/u/satyanarayana_alla/" target="_blank" rel="noopener">LeetCode</a>
+          <a class="profile-link" href="https://www.hackerrank.com/profile/satyanarayanaal4" target="_blank" rel="noopener">HackerRank</a>
+          <a class="profile-link" href="https://github.com/satyanarayana2712" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero-photo" data-aos="fade-left" aria-hidden="false">
+        <!-- Replace with your real image at assets/me.png; fallback uses CSS avatar style -->
+        <img src="assets/me.png" alt="Satyanarayana — profile" id="profile-photo" class="avatar">
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="section about" data-aos="fade-up" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About</h2>
+        <p>
+          I am a B.Tech student specializing in Artificial Intelligence & Machine Learning (AIML),
+          focused on becoming a full-stack developer (Python) and improving problem solving (DSA with Java).
+          My long-term goal is to work in Data Science. Currently learning full-stack development and building practical projects.
+        </p>
+
+        <ul class="mini-info" aria-hidden="false">
+          <li><strong>Status:</strong> Student (Fresher)</li>
+          <li><strong>College:</strong> Sri Vasavi Engineering College (AIML)</li>
+          <li><strong>CGPA:</strong> 8.4</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills" data-aos="zoom-in" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills-grid" role="list">
+          <div class="skill-card" role="listitem">Python</div>
+          <div class="skill-card" role="listitem">Java</div>
+          <div class="skill-card" role="listitem">HTML</div>
+          <div class="skill-card" role="listitem">CSS</div>
+          <div class="skill-card" role="listitem">JavaScript</div>
+          <div class="skill-card" role="listitem">DSA (Java)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects" data-aos="fade-up" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Projects</h2>
+        <p class="muted">Reference cards — replace when you add real projects.</p>
+
+        <div class="projects-grid">
+          <article class="project-card" data-aos="fade-up">
+            <div class="project-thumb project-thumb-1" role="img" aria-label="Student Feedback System thumbnail"></div>
+            <div class="project-meta">Web App</div>
+            <h3>Student Feedback System</h3>
+            <p>Flask + SQLite application for collecting and visualizing student feedback. Authentication, CRUD and simple analytics.</p>
+            <div class="tech">Flask • SQLite • Bootstrap • Chart.js</div>
+            <a class="btn small" href="#" data-project="feedback">Preview</a>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="project-thumb project-thumb-2" role="img" aria-label="Task Manager thumbnail"></div>
+            <div class="project-meta">Web App</div>
+            <h3>Simple Task Manager</h3>
+            <p>Responsive To-Do app with REST endpoints. Designed to be deployed as a small microservice.</p>
+            <div class="tech">Django • REST • JavaScript</div>
+            <a class="btn small" href="#" data-project="tasks">Preview</a>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="project-thumb project-thumb-3" role="img" aria-label="Data Capstone thumbnail"></div>
+            <div class="project-meta">Data Science</div>
+            <h3>Data Science Capstone (planned)</h3>
+            <p>End-to-end data analysis and model deployment. Notebook-driven exploration with Dockerized serving.</p>
+            <div class="tech">Pandas • scikit-learn • Docker</div>
+            <a class="btn small" href="#" data-project="capstone">Preview</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education" data-aos="fade-right" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading">Education</h2>
+        <div class="edu-list">
+          <div class="edu-item">
+            <h3>Sri Vasavi Engineering College</h3>
+            <p>B.Tech — Artificial Intelligence & Machine Learning (AIML)</p>
+            <p><strong>CGPA:</strong> 8.4 (ongoing)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact" data-aos="fade-up" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contact-heading">Contact</h2>
+          <p>I’m open to internships and beginner-level roles. Send a quick message or download my resume above.</p>
+
+          <ul class="contact-info">
+            <li><strong>Email:</strong> <a href="mailto:satyanarayanaalla88@gmail.com">satyanarayanaalla88@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">linkedin.com/in/yourprofile</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/satyanarayana2712" target="_blank" rel="noopener">github.com/satyanarayana2712</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Send me an email</h3>
+          <form id="contact-form" class="contact-form" aria-label="Contact form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="cf-name" required placeholder="Your name">
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="cf-email" required placeholder="your@example.com">
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" id="cf-message" required placeholder="Write a short message"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Email</button>
+              <button type="button" id="form-reset" class="btn outline">Reset</button>
+            </div>
+
+            <p id="form-status" class="muted" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Satyanarayana Alla — Built with HTML, CSS &amp; JS</p>
+    </div>
+  </footer>
+
+  <!-- AOS Script (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script src="script.js"></script>
+  <script>if(window.AOS) AOS.init({ duration:900, easing:'ease-in-out', once:true });</script>
+</body>
+</html>
